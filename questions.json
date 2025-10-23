@@ -1,0 +1,170 @@
+{
+  "heading": "Real Life Problems On Addition and Subtraction",
+  "topics": [
+    {
+      "heading": "Real Life Problems On Addition and Subtraction",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "There were 75 books in the trolley. The librarian bought 28 more. <br><img width='40%' src='./assests/images/1.png'><br>To find the new total, we should ______ 28 to 75.",
+    "options": [
+      { "text": "Add" },
+      { "text": "Subtract" },
+      { "text": "None" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "There were 92 balloons. 19 popped.<br><img width='40%' src='./assests/images/2.png'><br> To find how many are left, we should ______ 19 from 92.",
+    "options": [
+      { "text": "Subtract" },
+      { "text": "Add" },
+      { "text": "None" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "If you spend $125 from $940, you add 125 to find the money left.",
+    "options": [
+      { "text": "False" },
+      { "text": "True" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "A fruit shop had 750 apples. It sold 450 apples. To find how many apples are left, we should add 450 to 750.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "There were 180 sandwiches. 65 were eaten. How many remain?",
+    "options": [
+      { "text": "Add: 180 + 65 = 245" },
+      { "text": "Subtract: 180 − 65 = 115" },
+      { "text": "Add: 180 + 65 = 115" },
+      { "text": "Subtract: 180 − 65 = 125" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A jacket costs $1,250. I paid $700 in advance. How much is left to pay?<br><img width='40%' src='./assests/images/3.png'><br>",
+    "options": [
+      { "text": "$450" },
+      { "text": "$550" },
+      { "text": "$1,950" },
+      { "text": "$700" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "A printer made 2,300 tickets. After giving some out, 1,875 remain. How many were distributed?",
+    "options": [
+      { "text": "300" },
+      { "text": "425" },
+      { "text": "375" },
+      { "text": "1,875" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "At a party, there were 50 pieces of cake. A restaurant delivered 25 pieces of cake.<br> Mia says that to find how many pieces there are, we should add 50 and 25.<br> Leo says that we should subtract 25 from 50. Who is right?",
+    "options": [
+      { "text": "Mia" },
+      { "text": "Leo" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "A shop had 64 bottles. It sold 29.<br> Sarah says that to find the new total, we should add 64 and 29.<br> Tom says that we should subtract 29 from 64. Who is right?",
+    "options": [
+      { "text": "Sarah" },
+      { "text": "Tom" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "A bicycle costs $1,850. A deposit of $1,200 was paid to purchase the bicycle.<br> Ben says that to find the amount that is left, we should add $1,850 and $1,200.<br> Charlie says that we should subtract $1,200 from $1,850. Who is right?",
+    "options": [
+      { "text": "Ben" },
+      { "text": "Charlie" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "At Oakdale School, there were 48 students in year 4 at the beginning of the year. Later, 17 students joined in the mid-term.<br> Olivia says you should add 48 and 17 to find out the total number of students.<br> Ethan says you should subtract 17 from 48. Who is right?",
+    "options": [
+      { "text": "Olivia" },
+      { "text": "Ethan" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "A bus has 48 passengers. At the next stop, 19 get off and 12 get on. Which expression matches the story?",
+    "options": [
+      { "text": "48 + 19 + 12" },
+      { "text": "48 − 19 + 12" },
+      { "text": "48 + 19 − 12" },
+      { "text": "48 − 12 − 19" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "In Christchurch, the temperature was 18 °C in the morning and 11 °C in the evening.<br><img width='40%' src='./assests/images/4.png'><br> What is the change in temperature?",
+    "options": [
+      { "text": "7 °C" },
+      { "text": "29 °C" },
+      { "text": "9 °C" },
+      { "text": "5 °C" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "There are 72 students in the school hall. Then, 15 students leave for sports practice, and 9 new students enter for a music rehearsal. Which expression shows the correct way to find the number of students now in the hall?",
+    "options": [
+      { "text": "72 + 15 + 9" },
+      { "text": "72 − 15 + 9" },
+      { "text": "72 + 15 − 9" },
+      { "text": "72 − 9 − 15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Lily had 20 apples. She purchased 60 more at the market.<br><img width='40%' src='./assests/images/5.png'><br> To find how many apples are in total, we should ______ 60 to 20.",
+    "options": [
+      { "text": "Add" },
+      { "text": "Subtract" },
+      { "text": "None" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
